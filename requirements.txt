@@ -1,0 +1,17 @@
+torch
+librosa
+soundfile
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+matplotlib
+seaborn
+onnx
+onnxruntime
+PyPDF2
+fastapi
+uvicorn
+python-multipart
+requests

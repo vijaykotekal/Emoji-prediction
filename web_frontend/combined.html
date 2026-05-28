@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Combined Emotion</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-mode="combined">
+    <header>
+      <div class="container">
+        <div class="nav"><a data-nav href="/">Home</a><a data-nav href="/text">Text</a><a data-nav href="/audio">Audio</a><a data-nav href="/combined">Combined</a><a data-nav href="/microphone">Microphone</a><a data-nav href="/batch">Batch</a><a data-nav href="/report">Report</a></div>
+        <div class="model"><label>Model<select id="modelSelect"></select></label></div>
+      </div>
+    </header>
+  <main class="container">
+    <div class="card">
+      <h1>Text + Audio</h1>
+      <p class="muted">Enter transcript and upload audio together for combined detection.</p>
+      <label>Transcript<textarea id="transcript" placeholder="Enter a sentence..."></textarea></label>
+      <label>WAV file<input type="file" id="fileInput" accept="audio/wav,audio/*"></label>
+      <canvas id="wave"></canvas>
+      <button id="predictBtn" class="primary">Predict Emoji</button>
+      <div class="big-emoji" id="bigEmoji">😐</div>
+      <div class="result" id="result"></div>
+      <canvas id="probChart"></canvas>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>History</h3><div id="history"></div></div>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

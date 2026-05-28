@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emotion Demo</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="hero card">
+        <div>
+          <h1>Emotion Demo</h1>
+          <p class="muted">Choose one task page. Each mode now lives on its own page.</p>
+          <div class="nav">
+            <a data-nav href="/">Home</a>
+            <a data-nav href="/text">Text</a>
+            <a data-nav href="/audio">Audio</a>
+            <a data-nav href="/combined">Combined</a>
+            <a data-nav href="/microphone">Microphone</a>
+            <a data-nav href="/batch">Batch</a>
+            <a data-nav href="/report">Report</a>
+          </div>
+          <div class="model" style="margin-top:8px;">
+            <label>Model<select id="modelSelect"></select></label>
+          </div>
+          <div class="pills">
+            <span class="pill">Text to Emoji</span>
+            <span class="pill">Audio to Emoji</span>
+            <span class="pill">Combined</span>
+            <span class="pill">Speech to Emoji</span>
+          </div>
+        </div>
+        <div class="card" style="margin:0;">
+          <div class="big-emoji">😐</div>
+          <p class="small" style="text-align:center; margin-bottom:0;">Select a mode to start predicting.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="grid">
+      <div class="card">
+        <h2>Text to Emoji</h2>
+        <p class="muted">Enter transcript text and detect emotion from text alone.</p>
+        <a class="btn primary" href="/text">Open Text Page</a>
+      </div>
+      <div class="card">
+        <h2>Audio to Emoji</h2>
+        <p class="muted">Upload a WAV file and detect emotion from voice only.</p>
+        <a class="btn primary" href="/audio">Open Audio Page</a>
+      </div>
+      <div class="card">
+        <h2>Text + Audio</h2>
+        <p class="muted">Provide transcript and audio together for combined detection.</p>
+        <a class="btn primary" href="/combined">Open Combined Page</a>
+      </div>
+      <div class="card">
+        <h2>Speech to Emoji</h2>
+        <p class="muted">Record through the microphone and detect the emotion live.</p>
+        <a class="btn primary" href="/microphone">Open Microphone Page</a>
+      </div>
+      <div class="card">
+        <h2>Batch Prediction</h2>
+        <p class="muted">Upload multiple files for a quick batch prediction run.</p>
+        <a class="btn primary" href="/batch">Open Batch Page</a>
+      </div>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

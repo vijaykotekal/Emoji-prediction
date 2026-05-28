@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Batch Emotion</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-mode="batch">
+  <header>
+    <div class="container">
+      <div class="nav"><a data-nav href="/">Home</a><a data-nav href="/text">Text</a><a data-nav href="/audio">Audio</a><a data-nav href="/combined">Combined</a><a data-nav href="/microphone">Microphone</a><a data-nav href="/batch">Batch</a><a data-nav href="/report">Report</a></div>
+      <div class="model"><label>Model<select id="modelSelect"></select></label></div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="card">
+      <h1>Batch Prediction</h1>
+      <p class="muted">Select multiple WAV files and run batch prediction.</p>
+      <label>WAV files<input type="file" id="batchFiles" accept="audio/wav,audio/*" multiple></label>
+      <button id="batchBtn" class="primary">Predict Batch</button>
+      <div class="result" id="result"></div>
+    </div>
+    <div class="card"><h3>History</h3><div id="history"></div></div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

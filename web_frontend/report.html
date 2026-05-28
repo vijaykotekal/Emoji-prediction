@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Model Report</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-mode="report">
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a data-nav href="/">Home</a>
+        <a data-nav href="/text">Text</a>
+        <a data-nav href="/audio">Audio</a>
+        <a data-nav href="/combined">Combined</a>
+        <a data-nav href="/microphone">Microphone</a>
+        <a data-nav href="/batch">Batch</a>
+        <a data-nav href="/report">Report</a>
+      </div>
+      <div class="model">
+        <label>Model<select id="modelSelect"></select></label>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="card">
+      <h1>Model Report</h1>
+      <p class="muted">This page reads the saved evaluation output files from the project root.</p>
+      <div class="nav" style="margin-bottom: 12px;">
+        <a class="btn primary" href="/classification_report.json" target="_blank" rel="noreferrer">Open classification_report.json</a>
+        <a class="btn primary" href="/confusion_matrix.png" target="_blank" rel="noreferrer">Open confusion_matrix.png</a>
+        <a class="btn primary" href="/artifacts.zip" download>Download artifacts.zip</a>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Confusion Matrix</h3>
+          <img src="/confusion_matrix.png" alt="Confusion matrix" style="width:100%; border-radius:12px; display:block;" />
+        </div>
+        <div class="card">
+          <h3>Classification Report</h3>
+          <pre id="reportJson" style="white-space:pre-wrap; margin:0;">Loading...</pre>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

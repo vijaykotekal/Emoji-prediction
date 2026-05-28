@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Text to Emoji</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-mode="text">
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a data-nav href="/">Home</a>
+        <a data-nav href="/text">Text</a>
+        <a data-nav href="/audio">Audio</a>
+        <a data-nav href="/combined">Combined</a>
+        <a data-nav href="/microphone">Microphone</a>
+        <a data-nav href="/batch">Batch</a>
+        <a data-nav href="/report">Report</a>
+      </div>
+      <div class="model">
+        <label>Model<select id="modelSelect"></select></label>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="card">
+      <h1>Text to Emoji</h1>
+      <p class="muted">Type a transcript and detect emotion from text only.</p>
+      <label>Transcript<textarea id="transcript" placeholder="Enter a sentence..."></textarea></label>
+      <button id="predictBtn" class="primary">Predict Emoji</button>
+      <div class="big-emoji" id="bigEmoji">😐</div>
+      <div class="result" id="result"></div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>History</h3><div id="history"></div></div>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

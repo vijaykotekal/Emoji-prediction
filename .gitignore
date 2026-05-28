@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+run_logs/
+
+# Keep code and reports in Git, but do not upload the raw audio dataset.
+*.wav
+data/TESS Toronto emotional speech set data/
+data/*.bak
+
+# Local review/export files generated while using the demo.
+Results/mismatches_review/
+Results/**/mismatches_review/
